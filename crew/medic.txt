@@ -1,0 +1,26 @@
+NAME: Dr. James Okafor
+ROLE: Medical Officer
+STATUS: Cautious
+HEALTH: 100%
+
+BACKGROUND:
+Former emergency room doctor who joined space fleet to see the universe.
+Has seen enough accidents to know when something is too risky.
+Keeps the crew healthy and grounded.
+
+SKILLS:
+- Medicine: Expert
+- Psychology: Advanced
+- Biology: Advanced
+- Temporal Effects: Basic
+
+INVENTORY:
+- Medical scanner
+- First aid kit (advanced)
+- Pharmaceutical supplies
+- Stress relief meditation program
+
+CURRENT THOUGHTS:
+"I've read the research on time travel effects on human biology. It's all
+theoretical. We could be exposing ourselves to unknown risks. But that's
+what we signed up for, I suppose."

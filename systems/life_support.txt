@@ -1,0 +1,20 @@
+SYSTEM: LIFE SUPPORT
+====================
+
+STATUS: ONLINE
+POWER: 100%
+INTEGRITY: OPTIMAL
+
+OXYGEN: 100% (30 days supply)
+WATER: 100% (30 days supply)
+FOOD: 100% (30 days supply)
+TEMPERATURE: 21°C (Optimal)
+RADIATION SHIELDING: ACTIVE
+
+NOTES:
+All systems functioning within normal parameters.
+Recycling systems operating at peak efficiency.
+
+"We have enough supplies for a month. Should be more than
+enough for this mission."
+- Dr. Okafor

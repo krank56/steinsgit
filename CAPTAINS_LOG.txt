@@ -1,0 +1,21 @@
+CAPTAIN'S LOG - SS TEMPORAL
+============================
+
+STARDATE: 2347.11.07
+LOCATION: Chronos Sector, Coordinates Unknown
+STATUS: CRITICAL
+
+ENTRY 001 - MISSION START
+--------------------------
+We've arrived at the Chronos Sector to investigate temporal anomalies.
+The crew is eager but cautious. All systems nominal. The time drive is
+powered up and ready for initial tests.
+
+Crew morale: HIGH
+Ship integrity: 100%
+Supplies: ADEQUATE (30 days)
+Fuel: FULL
+
+The universe seems normal. For now.
+
+[END INITIAL ENTRY]

@@ -1,0 +1,25 @@
+NAME: Commander Sarah Chen
+ROLE: Captain
+STATUS: Determined
+HEALTH: 100%
+
+BACKGROUND:
+Veteran of three deep-space missions. Expert in temporal mechanics.
+Has a PhD in Quantum Physics. Known for staying calm under pressure.
+This is her first command of a time-capable vessel.
+
+SKILLS:
+- Leadership: Expert
+- Temporal Navigation: Advanced
+- Combat: Basic
+- Engineering: Intermediate
+
+INVENTORY:
+- Command tablet
+- Personal sidearm
+- Family photo (lucky charm)
+- Temporal field generator (experimental)
+
+CURRENT THOUGHTS:
+"Something feels wrong about this sector. The readings are... off.
+But we have a mission to complete."

@@ -1,0 +1,22 @@
+SYSTEM: MAIN ENGINES
+====================
+
+STATUS: ONLINE
+POWER: 100%
+INTEGRITY: OPTIMAL
+FUEL: 100%
+
+PROPULSION TYPE: Ion Drive
+MAXIMUM SPEED: 0.3c
+CURRENT SPEED: Station-keeping
+
+NAVIGATION: LOCKED
+COORDINATES: Chronos Sector - Grid 442-Alpha
+
+NOTES:
+Engines are purring like a kitten. All diagnostics clean.
+We're holding position perfectly.
+
+"These engines have never let me down. It's the time drive
+I'm worried about."
+- Marcus Rodriguez

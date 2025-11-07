@@ -1,0 +1,26 @@
+NAME: Marcus "Wrench" Rodriguez
+ROLE: Chief Engineer
+STATUS: Anxious
+HEALTH: 100%
+
+BACKGROUND:
+Grew up on mining colonies, learned to fix anything with spare parts.
+Brilliant with engines but superstitious about experimental tech.
+Has a bad feeling about the time drive.
+
+SKILLS:
+- Engineering: Expert
+- Repair: Expert
+- Temporal Mechanics: Basic
+- Programming: Intermediate
+
+INVENTORY:
+- Multi-tool kit (advanced)
+- Spare power cells (3x)
+- Lucky wrench
+- Technical manuals
+
+CURRENT THOUGHTS:
+"I've checked the time drive three times. Everything looks good on paper,
+but I don't trust it. There's something about messing with time that just
+feels... wrong."

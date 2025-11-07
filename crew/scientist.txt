@@ -1,0 +1,26 @@
+NAME: Dr. Yuki Tanaka
+ROLE: Temporal Physicist
+STATUS: Excited
+HEALTH: 100%
+
+BACKGROUND:
+Prodigy who published groundbreaking papers on timeline theory at age 22.
+Obsessed with temporal phenomena. Sometimes forgets about danger in pursuit
+of discovery. The time drive is partially based on their research.
+
+SKILLS:
+- Temporal Science: Expert
+- Analysis: Expert
+- Navigation: Intermediate
+- Combat: Poor
+
+INVENTORY:
+- Temporal scanner (prototype)
+- Research notes
+- Quantum entanglement detector
+- Coffee thermos (always full somehow)
+
+CURRENT THOUGHTS:
+"This is it! We're actually going to test real time travel! The readings
+in this sector are incredible. I'm detecting at least three overlapping
+temporal fields. This is going to make history!"
