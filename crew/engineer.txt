@@ -1,6 +1,6 @@
 NAME: Marcus "Wrench" Rodriguez
 ROLE: Chief Engineer
-STATUS: Anxious and Angry
+STATUS: Focused and Exhausted
 HEALTH: 100%
 
 BACKGROUND:
@@ -16,9 +16,10 @@ SKILLS:
 
 INVENTORY:
 - Multi-tool kit (advanced)
-- Spare power cells (3x)
-- Lucky wrench
-- Technical manuals
+- Spare power cells (2x - used one)
+- Lucky wrench (clutched tightly)
+- Technical manuals (pages bookmarked)
+- Replacement flux capacitor (salvaged)
 
 CURRENT THOUGHTS:
 "I KNEW IT. I knew something would go wrong. The drive's main conduit is

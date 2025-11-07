@@ -2,7 +2,7 @@ SYSTEM: LIFE SUPPORT
 ====================
 
 STATUS: ONLINE (degraded)
-POWER: 89%
+POWER: 45% (draining rapidly - diverted to time drive repairs)
 INTEGRITY: REDUCED
 
 OXYGEN: 78% (14 days supply - decreasing?)

@@ -65,3 +65,30 @@ timeline that lets us escape.
 We are out of normal time. Our only hope is to master timeline navigation.
 
 [END EMERGENCY LOG]
+
+ENTRY 004 - REPAIR TIMELINE
+----------------------------
+[TIMELINE BRANCH: REPAIR-DRIVE]
+
+We've decided to focus on repairing the time drive. Marcus is leading the
+effort. If we can fix the temporal field generator, we might be able to
+force our way out of the loop.
+
+Dr. Tanaka has identified the damaged components. We need:
+1. Quantum flux capacitor (damaged)
+2. Temporal field coils (misaligned)
+3. Causality buffer (overloaded)
+
+Marcus is working around the clock. The crew is helping where they can.
+
+[REPAIR PROGRESS: 45%]
+
+CRITICAL UPDATE:
+Marcus is routing maximum power to the temporal field coils. It's working!
+The repairs are stabilizing. But we're burning through our power reserves
+fast. We're committed now - we either break free or we run out of power
+trying.
+
+DECISION: All power to repairs. Force our way out of the loop.
+
+[END ENTRY]
