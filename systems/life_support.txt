@@ -1,9 +1,9 @@
 SYSTEM: LIFE SUPPORT
 ====================
 
-STATUS: ONLINE (degraded)
-POWER: 45% (draining rapidly - diverted to time drive repairs)
-INTEGRITY: REDUCED
+STATUS: EMERGENCY STASIS MODE
+POWER: 15% (minimal - crew in medical stasis)
+INTEGRITY: STABLE
 
 OXYGEN: 78% (14 days supply - decreasing?)
 WATER: 72% (14 days supply - decreasing?)
@@ -11,14 +11,22 @@ FOOD: 69% (14 days supply - decreasing?)
 TEMPERATURE: 21°C (Optimal)
 RADIATION SHIELDING: ACTIVE
 
-NOTES:
-Temporal anomalies affecting supply tracking. Supplies seem to be
-depleting across loop iterations. This shouldn't be possible, but
-the loop is creating entropy. We have less time than we thought.
+EMERGENCY STASIS PROTOCOL ACTIVE:
+All crew members in medical stasis for 15-minute escape window.
+Power redirected to critical systems (repairs + counter-wave).
 
-CRITICAL: If supplies continue decreasing with each loop, we will
-run out even if we stay trapped in the "same" 72 hours.
+Crew vital signs:
+- Commander Chen: STABLE (stasis)
+- Marcus Rodriguez: STABLE (stasis)
+- Dr. Yuki Tanaka: STABLE (stasis)
+- Dr. James Okafor: STABLE (stasis)
 
-"The temporal stress is affecting everything. Our supplies are
-somehow bleeding away across timelines. We need to escape soon."
-- Dr. Okafor
+"This is it. Everyone's lives are in my hands. The stasis is holding.
+We have 15 minutes to escape the loop. After that, we wake up free...
+or we don't wake up at all."
+- Dr. Okafor (automated log before entering stasis)
+
+CRITICAL NOTE: Supply depletion has STOPPED. Breaking the loop will
+prevent further entropy across iterations. We're going to make it.
+
+STEINS GATE ACHIEVED
