@@ -1,6 +1,6 @@
 NAME: Dr. Yuki Tanaka
 ROLE: Temporal Physicist
-STATUS: Terrified but Fascinated
+STATUS: Excited by Discovery
 HEALTH: 100%
 
 BACKGROUND:
@@ -21,9 +21,8 @@ INVENTORY:
 - Coffee thermos (always full somehow)
 
 CURRENT THOUGHTS:
-"This is unprecedented! We're living in a superposition of timelines. The
-math suggests we can still navigate - create branches, explore possibilities,
-and merge successful outcomes. It's dangerous, but theoretically possible.
-We need to find the timeline where we fix the drive AND break the loop.
-If we merge the wrong timelines, the paradoxes could tear the ship apart...
-or worse. But what choice do we have?"
+"I found it! The source! It's not our fault - there's something out there
+creating these temporal pulses. Every 72 hours, it resets local spacetime.
+We just happened to be testing our drive when a pulse hit. The question is:
+what IS it? And more importantly, can we use our drive to counteract it?
+If we can match the frequency and create an inverse temporal wave..."

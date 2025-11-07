@@ -65,3 +65,20 @@ timeline that lets us escape.
 We are out of normal time. Our only hope is to master timeline navigation.
 
 [END EMERGENCY LOG]
+
+ENTRY 004 - INVESTIGATION TIMELINE
+-----------------------------------
+[TIMELINE BRANCH: INVESTIGATE-ANOMALY]
+
+We've decided to investigate the source of the temporal anomalies. Maybe
+the loop wasn't caused by our drive malfunction - maybe something else
+in this sector is causing it.
+
+Dr. Tanaka is running deep scans. The sensors show a massive temporal
+distortion 2 AU away. It's... pulsing. Like a heartbeat.
+
+If we can understand what's causing the loop, maybe we can counteract it.
+
+[INVESTIGATION PROGRESS: 20%]
+
+[END ENTRY]

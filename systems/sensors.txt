@@ -29,3 +29,22 @@ Most lead to failure. We need to navigate carefully."
 
 "I don't want to see our own ghosts. Let's just focus on getting out."
 - Commander Chen
+
+INVESTIGATION LOG:
+------------------
+Deep scan initiated. Focusing sensors on temporal anomaly source.
+
+DISCOVERY: Massive temporal distortion detected 2 AU distant
+- Signature: Unknown (not natural, not artificial)
+- Power output: Enormous
+- Pattern: Regular pulses every 72 hours (matching loop duration!)
+- Structure: Possibly a rift in spacetime itself
+
+"This is it! The anomaly isn't from our drive - our drive failure was a
+SYMPTOM. Something out there is creating a temporal field so strong it
+caught us in its wake. We need to understand what it is."
+- Dr. Tanaka
+
+"Whatever it is, it's been pulsing for a while. Each pulse seems to reset
+the local timestream. We jumped into it at the worst possible moment."
+- Commander Chen

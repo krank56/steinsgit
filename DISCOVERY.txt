@@ -1,0 +1,37 @@
+TEMPORAL ANOMALY DISCOVERY
+==========================
+
+CLASSIFICATION: Unknown
+DISTANCE: 2.0 AU
+DESIGNATION: TA-001 ("The Pulse")
+
+CHARACTERISTICS:
+- Regular temporal pulses every 72 hours
+- Creates localized time loop in surrounding space
+- Power output: Exceeds anything in known database
+- Origin: Undetermined (natural/artificial/other?)
+
+HYPOTHESIS:
+The anomaly may be:
+1. A natural temporal phenomenon (black hole remnant?)
+2. An artificial device (ancient alien technology?)
+3. A tear in spacetime itself
+4. Something we don't have a framework to understand
+
+DANGER LEVEL: CRITICAL
+The next pulse occurs in approximately 64 hours. When it hits,
+the loop resets. We need to either:
+- Escape before the pulse
+- Find a way to counteract the pulse
+- Use the pulse to our advantage somehow
+
+NOTES FROM DR. TANAKA:
+"If we could synchronize our time drive with the pulse frequency,
+we might be able to create a counter-wave. It's risky - if we get
+the timing wrong, we could make things worse. But it might be our
+best shot at breaking free."
+
+NOTES FROM COMMANDER CHEN:
+"We could also try to navigate TO the source. Understand it.
+Maybe even shut it down if it's artificial. But traveling 2 AU
+in our damaged state is dangerous."
