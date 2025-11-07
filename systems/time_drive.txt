@@ -57,3 +57,21 @@ could create paradoxes - but we're out of options."
 "I can maybe repair this if we get the right parts and conditions.
 But those might only exist in other timeline branches..."
 - Marcus
+
+COUNTER-WAVE PROTOCOL:
+----------------------
+Based on Dr. Tanaka's discovery of the external pulse, we're attempting
+a different approach: use the time drive to generate a COUNTER-WAVE that
+cancels out the anomaly's temporal field.
+
+Power allocation: MAXIMUM to counter-wave generation
+Risk: High power drain, untested technique
+Benefit: Could neutralize the loop at its source
+
+"If we match the frequency and invert the phase, we can create destructive
+interference with the anomaly's pulse. It's elegant - we don't fight the
+loop, we cancel it out. But we need ALL our power for this."
+- Dr. Tanaka
+
+COUNTER-WAVE PROGRESS: 35%
+NEXT PULSE IN: 64 hours

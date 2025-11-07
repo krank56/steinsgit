@@ -79,6 +79,16 @@ distortion 2 AU away. It's... pulsing. Like a heartbeat.
 
 If we can understand what's causing the loop, maybe we can counteract it.
 
-[INVESTIGATION PROGRESS: 20%]
+[INVESTIGATION PROGRESS: 55%]
+
+CRITICAL UPDATE:
+Dr. Tanaka has a plan: generate a counter-wave to cancel out the anomaly's
+pulse. It's brilliant - instead of trying to brute force our way out, we
+neutralize the source of the loop itself.
+
+We're diverting all power to the counter-wave generator. It's our best shot.
+Marcus is skeptical, but the math checks out.
+
+DECISION: All power to counter-wave generation. Cancel the anomaly.
 
 [END ENTRY]

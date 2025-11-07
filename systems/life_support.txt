@@ -2,7 +2,7 @@ SYSTEM: LIFE SUPPORT
 ====================
 
 STATUS: ONLINE (degraded)
-POWER: 89%
+POWER: 42% (draining rapidly - diverted to counter-wave generation)
 INTEGRITY: REDUCED
 
 OXYGEN: 78% (14 days supply - decreasing?)
