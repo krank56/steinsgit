@@ -1,0 +1,232 @@
+STEINSGIT - HINTS FOR STUCK PLAYERS
+====================================
+
+This file provides progressive hints for players who are stuck.
+Read only as much as you need!
+
+---
+
+HINT LEVEL 1: GETTING STARTED
+------------------------------
+
+Q: I just cloned the repo. What do I do first?
+A: Start by reading files to understand the situation:
+   - cat README.md
+   - cat CAPTAINS_LOG.txt
+   - cat GAME_GUIDE.txt
+
+Q: How do I see what happened?
+A: Use git log to see the timeline:
+   git log --all --graph --oneline
+
+Q: Where are the different timelines?
+A: They're Git branches! See them with:
+   git branch -a
+
+---
+
+HINT LEVEL 2: EXPLORING TIMELINES
+----------------------------------
+
+Q: How do I explore the different timeline branches?
+A: Use git checkout to travel to each timeline:
+   git checkout timeline/repair-drive
+   git checkout timeline/investigate-anomaly
+   git checkout main
+
+Q: What should I look for in each timeline?
+A: Read the files that changed! Check:
+   - CAPTAINS_LOG.txt (different in each timeline)
+   - systems/time_drive.txt (shows different approaches)
+   - DISCOVERY.txt (only exists in investigate-anomaly!)
+
+Q: How do I see what's different between timelines?
+A: Use git diff:
+   git diff timeline/repair-drive timeline/investigate-anomaly
+
+---
+
+HINT LEVEL 3: MERGING TIMELINES
+--------------------------------
+
+Q: How do I combine the timelines?
+A: First, go back to main:
+   git checkout main
+
+   Then merge one timeline:
+   git merge timeline/repair-drive
+
+   Then merge the other:
+   git merge timeline/investigate-anomaly
+
+Q: I got a merge conflict! What does that mean?
+A: That's a TEMPORAL PARADOX! The two timelines made contradictory
+   decisions that can't both be true. This is the main challenge!
+
+Q: How do I see which files have conflicts?
+A: Run: git status
+   It will show "both modified" for conflicted files.
+
+---
+
+HINT LEVEL 4: RESOLVING CONFLICTS
+----------------------------------
+
+Q: What do the conflict markers mean?
+A: When you open a conflicted file, you'll see:
+
+   <<<<<<< HEAD
+   (This is from the first timeline you merged)
+   =======
+   (This is from the second timeline you're merging)
+   >>>>>>> timeline/investigate-anomaly
+
+Q: How do I resolve a conflict?
+A: 1. Open the conflicted file in a text editor
+   2. Look at both versions between the markers
+   3. Decide which to keep (or combine them creatively!)
+   4. Delete the conflict markers (<<<, ===, >>>)
+   5. Save the file
+   6. git add <filename>
+   7. Repeat for all conflicted files
+   8. git commit
+
+Q: Which version should I choose?
+A: That's up to you! The game has multiple solutions. Consider:
+   - Can you combine both approaches?
+   - Do you have enough resources (power) for both?
+   - What would make narrative sense?
+
+---
+
+HINT LEVEL 5: SPECIFIC CONFLICTS
+---------------------------------
+
+Q: Both timelines want to use maximum power. What do I do?
+A: This is the central paradox. Options:
+   - Choose one approach over the other
+   - Split power between both (50/50)
+   - Find a creative third solution
+   - Redirect power from another system (risky!)
+
+Q: The CAPTAINS_LOG has conflicts. What should I write?
+A: Write a log entry that acknowledges BOTH discoveries:
+   - Marcus's repair progress
+   - Dr. Tanaka's discovery of the anomaly
+   - Your decision on how to proceed
+
+Q: Should I keep the DISCOVERY.txt file?
+A: Yes! It contains crucial information even if you don't follow
+   that timeline's approach. Knowledge from both timelines helps!
+
+---
+
+HINT LEVEL 6: ADVANCED TECHNIQUES
+----------------------------------
+
+Q: Is there a way to avoid merge conflicts?
+A: Yes! You can:
+   - Use git cherry-pick to take specific commits
+   - Merge in a different order
+   - Create a new branch and manually combine approaches
+   - Use git merge -Xours or -Xtheirs (but you'll miss content!)
+
+Q: Can I undo a bad merge?
+A: Yes! Before you commit the merge:
+   git merge --abort
+
+   After committing:
+   git reset --hard HEAD~1
+   (WARNING: This loses the merge!)
+
+Q: How do I see what I did in the past?
+A: Use git reflog to see all your Git operations.
+   You can recover from almost anything!
+
+---
+
+HINT LEVEL 7: WINNING THE GAME
+-------------------------------
+
+Q: How do I know if I won?
+A: After resolving all conflicts and completing the merge,
+   read the files to see if your solution makes sense:
+   - Does the time drive have enough power?
+   - Did you address the anomaly?
+   - Is the crew safe?
+   - Do the logs tell a coherent story?
+
+Q: Is there only one winning solution?
+A: No! There are multiple valid ways to escape the loop.
+   The game rewards creative problem-solving.
+
+Q: What's the "perfect" ending?
+A: Check the timeline/steins-gate branch (if it exists) for
+   one possible perfect solution. But yours might be better!
+
+---
+
+HINT LEVEL 8: STILL STUCK?
+---------------------------
+
+If you're still stuck, here's a step-by-step walkthrough:
+
+1. git checkout main
+2. git merge timeline/repair-drive
+   (This should succeed without conflicts)
+
+3. git merge timeline/investigate-anomaly
+   (This will create conflicts!)
+
+4. git status
+   (See which files have conflicts)
+
+5. For each conflicted file:
+   - Open it in a text editor
+   - Find the <<<<<<< markers
+   - Decide what to keep
+   - Remove the markers
+   - Save the file
+   - git add <filename>
+
+6. git commit
+   (Git will open an editor with a merge message)
+
+7. Read your merged files to see if the story makes sense!
+
+---
+
+EXAMPLE CONFLICT RESOLUTION
+----------------------------
+
+Here's one way to resolve the power allocation conflict in
+systems/time_drive.txt:
+
+ORIGINAL CONFLICT:
+<<<<<<< HEAD
+Power allocation: MAXIMUM to temporal stabilization
+=======
+Power allocation: MAXIMUM to counter-wave generation
+>>>>>>> timeline/investigate-anomaly
+
+SOLUTION 1 (Choose one):
+Power allocation: MAXIMUM to counter-wave generation
+NOTE: Repairs at 45% will hold long enough for counter-wave
+
+SOLUTION 2 (Combine):
+Power allocation: 60% to counter-wave, 40% to repairs
+RISK: Neither at maximum efficiency, but both operational
+
+SOLUTION 3 (Creative):
+Power allocation: Diverting from life support (EMERGENCY MEASURE)
+Running both repairs AND counter-wave at 80% each
+
+Pick what makes sense to you!
+
+---
+
+REMEMBER: The journey is more important than the destination.
+Git is a tool for navigating complexity, and so is this game.
+There's no single "right" answer - only choices and consequences.
+
+El Psy Kongroo.

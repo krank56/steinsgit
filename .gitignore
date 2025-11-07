@@ -1,0 +1,38 @@
+# STEINSGIT - Git Ignore File
+# =============================
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Player's personal notes (optional - players can track their own notes)
+# Uncomment if you want to allow players to create personal note files
+# PLAYER_NOTES.txt
+# MY_STRATEGY.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Don't ignore game files!
+# All crew files, systems, and logs are part of the game
+!crew/
+!systems/
+!*.txt
