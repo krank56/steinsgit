@@ -1,6 +1,6 @@
 NAME: Dr. James Okafor
 ROLE: Medical Officer
-STATUS: Cautious
+STATUS: Stressed
 HEALTH: 100%
 
 BACKGROUND:
@@ -21,6 +21,8 @@ INVENTORY:
 - Stress relief meditation program
 
 CURRENT THOUGHTS:
-"I've read the research on time travel effects on human biology. It's all
-theoretical. We could be exposing ourselves to unknown risks. But that's
-what we signed up for, I suppose."
+"Everyone is experiencing temporal disorientation. Headaches, déjà vu,
+phantom memories of things that haven't happened yet - or happened in other
+timelines. I'm treating the symptoms, but the real cure is escaping this loop.
+Each crew member is handling it differently. I'm worried about their mental
+state if we stay trapped much longer. We need to get out of here soon."

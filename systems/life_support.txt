@@ -1,20 +1,24 @@
 SYSTEM: LIFE SUPPORT
 ====================
 
-STATUS: ONLINE
-POWER: 100%
-INTEGRITY: OPTIMAL
+STATUS: ONLINE (degraded)
+POWER: 89%
+INTEGRITY: REDUCED
 
-OXYGEN: 100% (30 days supply)
-WATER: 100% (30 days supply)
-FOOD: 100% (30 days supply)
+OXYGEN: 78% (14 days supply - decreasing?)
+WATER: 72% (14 days supply - decreasing?)
+FOOD: 69% (14 days supply - decreasing?)
 TEMPERATURE: 21°C (Optimal)
 RADIATION SHIELDING: ACTIVE
 
 NOTES:
-All systems functioning within normal parameters.
-Recycling systems operating at peak efficiency.
+Temporal anomalies affecting supply tracking. Supplies seem to be
+depleting across loop iterations. This shouldn't be possible, but
+the loop is creating entropy. We have less time than we thought.
 
-"We have enough supplies for a month. Should be more than
-enough for this mission."
+CRITICAL: If supplies continue decreasing with each loop, we will
+run out even if we stay trapped in the "same" 72 hours.
+
+"The temporal stress is affecting everything. Our supplies are
+somehow bleeding away across timelines. We need to escape soon."
 - Dr. Okafor

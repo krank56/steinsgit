@@ -1,6 +1,6 @@
 NAME: Commander Sarah Chen
 ROLE: Captain
-STATUS: Determined
+STATUS: Determined but Shaken
 HEALTH: 100%
 
 BACKGROUND:
@@ -21,5 +21,8 @@ INVENTORY:
 - Temporal field generator (experimental)
 
 CURRENT THOUGHTS:
-"Something feels wrong about this sector. The readings are... off.
-But we have a mission to complete."
+"We're trapped. I can feel echoes of other loops - other versions of myself
+making different decisions. Some of those timelines end badly. Very badly.
+I need to stay focused. My crew is depending on me to navigate us out of this.
+The time drive can still create branches, even if it can't free us yet.
+Maybe the answer lies in exploring alternate timelines..."

@@ -35,3 +35,33 @@ Marcus still seems nervous, but even he has to admit the test went perfectly.
 I can see the excitement in everyone's eyes. We're making history.
 
 [END ENTRY]
+
+ENTRY 003 - DISASTER
+--------------------
+[EMERGENCY LOG - AUTOMATIC RECORDING]
+
+We attempted a longer jump - 72 hours. Something went catastrophically wrong.
+The temporal field collapsed mid-jump. Reality itself seemed to fracture.
+
+The ship is caught in a temporal loop. We're reliving the same 72 hours over
+and over. Every time we reach this moment, time resets. I can feel it -
+fragments of memories from loops we haven't lived yet.
+
+Crew morale: PANICKED
+Ship integrity: 87% (temporal stress fractures)
+Supplies: CRITICAL (14 days - and decreasing with each loop?)
+Fuel: 67%
+
+The time drive is malfunctioning. Sensors show we're trapped in a closed
+timelike curve. Dr. Tanaka is running calculations. Marcus is trying repairs.
+Dr. Okafor is treating crew for temporal disorientation.
+
+We need to find a way to break the loop. The only tool we have is the
+damaged time drive itself. We must navigate through alternate timelines,
+find the right sequence of events, and merge them to create a stable
+timeline that lets us escape.
+
+[CRITICAL MISSION]
+We are out of normal time. Our only hope is to master timeline navigation.
+
+[END EMERGENCY LOG]

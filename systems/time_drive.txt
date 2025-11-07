@@ -1,9 +1,9 @@
 SYSTEM: TEMPORAL DRIVE CORE
 ===========================
 
-STATUS: ONLINE
-POWER: 100%
-INTEGRITY: OPTIMAL
+STATUS: MALFUNCTIONING
+POWER: 67%
+INTEGRITY: DAMAGED (Temporal fractures)
 TEMPERATURE: NOMINAL
 
 CAPABILITIES:
@@ -19,9 +19,11 @@ Cooldown period: 15 minutes
 Emergency shutoff: ARMED
 
 WARNINGS:
-[!] Experimental technology
-[!] Paradox prevention not guaranteed
-[!] Multiple timeline navigation untested
+[!!!] CRITICAL: TEMPORAL LOOP DETECTED
+[!!!] CAUSALITY VIOLATION IN PROGRESS
+[!] Drive integrity compromised
+[!] Timeline fragmentation detected
+[!] Paradox cascade possible
 
 LAST DIAGNOSTIC: ALL SYSTEMS GREEN
 LAST JUMP: 5 minutes backward - SUCCESS
@@ -33,6 +35,25 @@ TEST RESULTS:
 ✓ Ship integrity maintained
 ✓ Temporal coordinates accurate
 
-"The first test was flawless! The drive performed even better than
-simulations predicted. Ready for extended range testing."
+FAILURE ANALYSIS:
+- Attempted 72-hour jump
+- Temporal field collapse during transition
+- Ship trapped in closed timelike curve
+- Loop duration: 72 hours
+- Current loop iteration: UNKNOWN
+
+REMAINING CAPABILITIES:
+✓ Timeline branching still possible
+✓ Short jumps within loop functional
+✓ Timeline merging theoretically possible
+✗ Loop escape mechanism: UNKNOWN
+
+"The drive can still create alternate timelines. That's our only hope.
+We need to explore different branches, find solutions, and merge the
+successful timelines together. It's incredibly risky - merge conflicts
+could create paradoxes - but we're out of options."
 - Dr. Tanaka
+
+"I can maybe repair this if we get the right parts and conditions.
+But those might only exist in other timeline branches..."
+- Marcus

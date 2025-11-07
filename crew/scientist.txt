@@ -1,6 +1,6 @@
 NAME: Dr. Yuki Tanaka
 ROLE: Temporal Physicist
-STATUS: Excited
+STATUS: Terrified but Fascinated
 HEALTH: 100%
 
 BACKGROUND:
@@ -21,6 +21,9 @@ INVENTORY:
 - Coffee thermos (always full somehow)
 
 CURRENT THOUGHTS:
-"IT WORKED! We actually time traveled! The readings were perfect - clean
-transition, no paradoxes, no side effects. This proves my theories!
-I want to run more tests immediately!"
+"This is unprecedented! We're living in a superposition of timelines. The
+math suggests we can still navigate - create branches, explore possibilities,
+and merge successful outcomes. It's dangerous, but theoretically possible.
+We need to find the timeline where we fix the drive AND break the loop.
+If we merge the wrong timelines, the paradoxes could tear the ship apart...
+or worse. But what choice do we have?"

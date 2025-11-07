@@ -1,27 +1,31 @@
 SYSTEM: SENSOR ARRAY
 ====================
 
-STATUS: ONLINE
-POWER: 100%
-INTEGRITY: OPTIMAL
+STATUS: ONLINE (erratic readings)
+POWER: 91%
+INTEGRITY: STRESSED
 RANGE: 5 AU
 
 DETECTIONS:
-- Standard cosmic background radiation
-- Multiple temporal anomalies (expected)
-- Unusual quantum fluctuations
-- [ANOMALY] Strange echo patterns
-- [WARNING] Temporal instability increasing
+- Temporal loop confirmed (72-hour cycle)
+- Multiple overlapping timeline branches detected
+- Ship exists in superposition of realities
+- [CRITICAL] Causality breach detected
+- [CRITICAL] Timeline fragmentation severe
+- [ANOMALY] Echo of ship from other loop iterations
+- [WARNING] Paradox cascade risk: HIGH
 
 NOTES:
-Sensors are picking up something strange. There are more
-temporal anomalies here than expected. It's like space-time
-itself is... fractured?
+We can detect other timeline branches. Some show the ship destroyed.
+Others show different crew configurations - alternate decisions we made
+or will make or are making in parallel timelines.
 
-The readings don't match any known phenomena.
+The sensors can help navigate between timelines, but the readings are
+overwhelming. We're seeing too many possibilities at once.
 
-"Fascinating! The temporal density here is off the charts!"
+"I can see at least 40 different timeline branches from this point.
+Most lead to failure. We need to navigate carefully."
 - Dr. Tanaka
 
-"These readings are making me nervous."
+"I don't want to see our own ghosts. Let's just focus on getting out."
 - Commander Chen
