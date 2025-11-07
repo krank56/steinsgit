@@ -70,5 +70,18 @@ something, it's unfixed in another timeline. I need to find a way to
 stabilize the repairs across all timelines..."
 - Marcus
 
-REPAIR PROGRESS: 15%
-ESTIMATED TIME: Unknown (temporal effects interfering)
+REPAIR PROGRESS: 45%
+ESTIMATED TIME: 12 hours
+
+CRITICAL DECISION MADE:
+Marcus has decided to INCREASE power to the temporal field coils to
+stabilize them. This will drain our remaining power reserves but should
+lock the repairs in place across all timelines.
+
+Power allocation: MAXIMUM to temporal stabilization
+Risk: High power drain
+Benefit: Repairs will persist across timeline merges
+
+"I'm going all-in. Maximum power to the coils. If this works, the drive
+will be stable enough to break us out of the loop by force."
+- Marcus
