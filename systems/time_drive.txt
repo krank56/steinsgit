@@ -57,3 +57,18 @@ could create paradoxes - but we're out of options."
 "I can maybe repair this if we get the right parts and conditions.
 But those might only exist in other timeline branches..."
 - Marcus
+
+REPAIR ATTEMPT LOG:
+-------------------
+Hour 1: Identified damaged quantum flux capacitor
+Hour 3: Attempting to realign temporal field coils
+Hour 5: Causality buffer showing signs of overload cascade
+Hour 8: Progress slow - components keep phasing between damaged/repaired states
+
+"The drive is existing in multiple states simultaneously. When I fix
+something, it's unfixed in another timeline. I need to find a way to
+stabilize the repairs across all timelines..."
+- Marcus
+
+REPAIR PROGRESS: 15%
+ESTIMATED TIME: Unknown (temporal effects interfering)
