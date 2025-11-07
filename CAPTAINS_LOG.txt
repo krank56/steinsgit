@@ -19,3 +19,19 @@ Fuel: FULL
 The universe seems normal. For now.
 
 [END INITIAL ENTRY]
+
+ENTRY 002 - FIRST TEST
+-----------------------
+We've begun initial tests of the time drive. Dr. Tanaka is ecstatic.
+The drive activated smoothly - we jumped back 5 minutes and returned.
+A complete success! The crew is celebrating.
+
+Crew morale: VERY HIGH
+Ship integrity: 100%
+Supplies: ADEQUATE
+Fuel: 98%
+
+Marcus still seems nervous, but even he has to admit the test went perfectly.
+I can see the excitement in everyone's eyes. We're making history.
+
+[END ENTRY]

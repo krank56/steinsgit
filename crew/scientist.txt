@@ -21,6 +21,6 @@ INVENTORY:
 - Coffee thermos (always full somehow)
 
 CURRENT THOUGHTS:
-"This is it! We're actually going to test real time travel! The readings
-in this sector are incredible. I'm detecting at least three overlapping
-temporal fields. This is going to make history!"
+"IT WORKED! We actually time traveled! The readings were perfect - clean
+transition, no paradoxes, no side effects. This proves my theories!
+I want to run more tests immediately!"
