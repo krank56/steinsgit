@@ -1,0 +1,101 @@
+GIT JOURNEY - PLAYER GUIDE
+===========================
+
+CURRENT SITUATION:
+You are Commander Sarah Chen, trapped in a temporal loop. The SS Temporal
+is reliving the same 72 hours endlessly. Your only hope is to master Git
+commands to navigate timelines and find a way to escape.
+
+THE STORY SO FAR:
+-----------------
+Check git log to see the timeline:
+
+git log --oneline --all --graph
+
+You'll see three commits on 'main':
+1. Mission Start (everything was fine)
+2. First Test (successful time jump)
+3. DISASTER (trapped in loop)
+
+From the disaster point, two timeline branches have been created:
+- timeline/repair-drive: Marcus attempts to repair the drive
+- timeline/investigate-anomaly: Dr. Tanaka investigates the source
+
+NEXT STEPS:
+-----------
+
+1. EXPLORE THE TIMELINES
+   Switch between timelines to see what happened:
+
+   git checkout timeline/repair-drive
+   cat CAPTAINS_LOG.txt
+   cat systems/time_drive.txt
+
+   git checkout timeline/investigate-anomaly
+   cat DISCOVERY.txt
+   cat systems/sensors.txt
+
+2. UNDERSTAND THE PARADOX
+   Both timelines made critical decisions about power allocation.
+   They both allocate MAX power to different systems!
+   These decisions conflict - they create a TEMPORAL PARADOX.
+
+3. MERGE THE TIMELINES
+   To escape, you need to combine knowledge from both timelines.
+   Try merging them:
+
+   git checkout main
+   git merge timeline/repair-drive
+   (This will succeed - first merge is easy)
+
+   git merge timeline/investigate-anomaly
+   (CONFLICT! This creates a paradox!)
+
+4. RESOLVE THE PARADOX
+   When you merge, Git will show you conflicts in several files.
+   These conflicts represent timeline paradoxes that you must resolve.
+
+   To resolve:
+   - Check which files have conflicts: git status
+   - Edit the conflicting files
+   - Choose which timeline's decision to keep, or combine them creatively
+   - Stage the resolved files: git add <filename>
+   - Complete the merge: git commit
+
+5. ADVANCED TIMELINE MANIPULATION
+   After resolving the paradox, you can use advanced Git commands:
+   - git stash: Store items in temporal quantum storage
+   - git cherry-pick: Extract specific events from other timelines
+   - git rebase: Rewrite timeline history (dangerous!)
+   - git reset: Emergency temporal reset
+   - git tag: Mark important waypoints
+
+TIPS:
+-----
+- Read all the crew files and system files to understand the situation
+- The DISCOVERY.txt file (in investigate branch) has crucial information
+- Power allocation is the key conflict - be creative in resolving it
+- Your decisions in conflict resolution determine the ending
+- There are multiple ways to resolve the paradoxes
+
+HINTS FOR CONFLICT RESOLUTION:
+------------------------------
+When you encounter merge conflicts, consider:
+- Can you combine BOTH approaches? (repairs AND counter-wave?)
+- Do you have enough power for both, or must you choose?
+- What would each crew member suggest?
+- Sometimes the answer is in synthesizing multiple timeline discoveries
+
+REMEMBER:
+---------
+Every Git command is a temporal operation. You're literally navigating
+through time and space. Master Git, escape the loop!
+
+Good luck, Commander. Time is running out.
+
+--- END GUIDE ---
+
+Want hints? Try these commands:
+git log --all --graph --oneline
+git branch -a
+git diff timeline/repair-drive timeline/investigate-anomaly

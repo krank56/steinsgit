@@ -1,0 +1,230 @@
+GIT JOURNEY - ADVANCED MECHANICS
+=================================
+
+This file explains how Git commands map to game mechanics and
+provides advanced techniques for experienced players.
+
+BASIC MECHANICS:
+----------------
+
+git status
+  └─> Ship status check - see what's changed, what's staged
+
+git log / git log --oneline --graph --all
+  └─> Review ship's temporal log - see all timeline branches
+
+git branch -a
+  └─> List all known timelines
+
+git checkout <branch>
+  └─> Travel to a different timeline
+
+git checkout <commit-hash>
+  └─> Travel to a specific moment in time (detached HEAD state)
+
+git diff <branch1> <branch2>
+  └─> Compare two timelines to see differences
+
+cat <filename>
+  └─> Read crew status, system reports, and ship logs
+
+
+INTERMEDIATE MECHANICS:
+-----------------------
+
+git merge <branch>
+  └─> Attempt to merge two timelines together
+  └─> May create PARADOXES (merge conflicts) that must be resolved
+
+git add <file>
+  └─> Stage timeline changes / prepare for commit
+
+git commit -m "message"
+  └─> Lock in your decisions / create a new timeline point
+
+git branch <name>
+  └─> Create a new timeline branch from current position
+
+git checkout -b <name>
+  └─> Create and switch to a new timeline in one command
+
+
+ADVANCED MECHANICS:
+-------------------
+
+git stash
+  └─> QUANTUM TEMPORAL STORAGE
+  └─> Temporarily store changes outside normal timeline
+  └─> Use case: You're mid-decision but need to check another timeline
+
+  Example:
+  (You're modifying crew files but need to check something)
+  git stash
+  git checkout other-timeline
+  (check things)
+  git checkout original-timeline
+  git stash pop
+
+git cherry-pick <commit-hash>
+  └─> SELECTIVE TIMELINE EXTRACTION
+  └─> Take ONE specific event from another timeline
+  └─> Use case: You want Marcus's repair from timeline A without
+      bringing all the other changes from that timeline
+
+  Example:
+  git log timeline/repair-drive --oneline
+  (note the hash of Marcus's breakthrough)
+  git checkout main
+  git cherry-pick <hash>
+
+git rebase <branch>
+  └─> TIMELINE REWRITING (DANGEROUS!)
+  └─> Replay your commits on top of another branch
+  └─> WARNING: Can create severe temporal instability
+  └─> Use case: You want to rewrite history to avoid a bad decision
+
+  Example:
+  git checkout timeline/repair-drive
+  git rebase main
+  (This replays repair-drive's commits on top of current main)
+
+git reset --soft HEAD~1
+  └─> TEMPORAL UNDO (SOFT)
+  └─> Undo last commit but keep the changes staged
+  └─> Use case: You made a commit but want to add more to it
+
+git reset --hard HEAD~1
+  └─> EMERGENCY TEMPORAL RESET (DANGEROUS!)
+  └─> Completely undo last commit - changes are LOST
+  └─> Use case: You made a catastrophic decision and need to rewind
+  └─> WARNING: Cannot be undone!
+
+git tag <name>
+  └─> TEMPORAL WAYPOINT
+  └─> Mark important moments you want to return to
+  └─> Use case: Before attempting risky merge, tag current state
+
+  Example:
+  git tag BEFORE_RISKY_MERGE
+  (attempt risky merge)
+  (if it goes wrong)
+  git reset --hard BEFORE_RISKY_MERGE
+
+git reflog
+  └─> SHIP'S BLACK BOX
+  └─> See ALL your git operations, even deleted timelines
+  └─> Use case: You lost a timeline and need to find it
+  └─> This is your safety net - nearly everything can be recovered
+
+
+PARADOX RESOLUTION (MERGE CONFLICTS):
+--------------------------------------
+
+When you merge timelines and get conflicts, files will look like:
+
+<<<<<<< HEAD
+Power allocation: MAXIMUM to temporal stabilization
+=======
+Power allocation: MAXIMUM to counter-wave generation
+>>>>>>> timeline/investigate-anomaly
+
+This represents a TEMPORAL PARADOX. The timelines have diverged
+and made incompatible decisions.
+
+TO RESOLVE:
+1. Edit the file to resolve the conflict
+2. Remove the conflict markers (<<<, ===, >>>)
+3. Decide which version to keep, or combine them creatively
+4. Save the file
+5. git add <file>
+6. git commit
+
+CREATIVE RESOLUTION EXAMPLES:
+- Combine approaches: "Power: 50% to repairs, 50% to counter-wave"
+- Find a third way: "Power: redirect from life support (risky!)"
+- Choose one but acknowledge the other: "Counter-wave (will repair later)"
+
+
+ADVANCED SCENARIOS:
+-------------------
+
+SCENARIO 1: Multiple Branch Merge
+Create a third timeline, then merge all three into main:
+
+git checkout -b timeline/radical-solution
+(make changes)
+git commit -m "Desperate gambit"
+git checkout main
+git merge timeline/repair-drive
+git merge timeline/investigate-anomaly
+git merge timeline/radical-solution
+
+SCENARIO 2: Timeline Comparison
+Compare all differences between two approaches:
+
+git diff timeline/repair-drive..timeline/investigate-anomaly
+
+SCENARIO 3: Selective Timeline Merging
+Merge only specific files from a timeline:
+
+git checkout timeline/investigate-anomaly -- DISCOVERY.txt
+git commit -m "Merged discovery knowledge only"
+
+SCENARIO 4: Time Travel to Specific Moments
+Jump to the exact moment of the first test:
+
+git log --oneline
+git checkout <hash-of-first-test>
+(look around)
+git checkout main  (return to present)
+
+
+WINNING THE GAME:
+-----------------
+
+To escape the temporal loop, you need to:
+1. Explore both timeline branches
+2. Understand the discoveries in each
+3. Merge the timelines successfully
+4. Resolve all paradoxes in a way that:
+   - Fixes the time drive
+   - Neutralizes or escapes the anomaly
+   - Keeps the crew alive
+   - Maintains enough power/resources
+
+There are multiple winning combinations! Be creative!
+
+
+EASTER EGGS & SECRETS:
+----------------------
+
+- Try viewing the graph of all timelines: git log --all --graph --oneline
+- Check what each crew member has in their inventory across timelines
+- The coffee thermos in Dr. Tanaka's inventory is "always full somehow"
+  (temporal shenanigans?)
+- Use git blame to see which "crew member" last modified a file
+- Some files may have subtle differences between timelines - spot them all!
+
+
+CHALLENGE MODE:
+---------------
+
+For experienced Git users, try these challenges:
+
+1. Complete the game using git rebase instead of git merge
+2. Create a fourth timeline branch with your own solution
+3. Resolve the paradox using only git cherry-pick (no merge!)
+4. Complete the game without ever resolving a merge conflict
+   (Hint: careful branch strategy required)
+5. Use git stash to "save" important items for later
+6. Tag every major decision and create a perfect timeline map
+
+
+REMEMBER:
+---------
+
+Every Git command is a temporal operation in this universe.
+The more Git you know, the more tools you have to escape.
+Time itself is your playground.
+
+Good luck, Temporal Navigator!
